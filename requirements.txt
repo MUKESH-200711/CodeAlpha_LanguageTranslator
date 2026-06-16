@@ -1,0 +1,5 @@
+deep-translator
+SpeechRecognition
+pyaudio
+gTTS
+pygame
